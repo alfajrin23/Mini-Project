@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo List</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title"><span id="typed-text"></span><span class="cursor">|</span></h1>
+    <div class="form-container">
+      <input type="text" id="todo-input" placeholder="Add a todo..." />
+      <input type="date" id="todo-date" />
+      <button id="add-btn" class="btn add">+</button>
+    </div>
+
+    <div class="filter-container">
+      <button id="filter-all" class="btn active">All</button>
+      <button id="filter-active" class="btn">Active</button>
+      <button id="filter-completed" class="btn">Completed</button>
+      <button id="delete-all" class="btn danger">Delete All</button>
+    </div>
+
+    <table class="todo-table">
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Due Date</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="todo-list">
+        <tr><td colspan="4" class="empty">No task found</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/script.js"></script>
+<footer class="footer">
+    <p>
+      © 2025 by 
+      <a href="https://alfajrin23.github.io/Personal-Portofolio/" target="_blank">
+        Al Fajrin A Alamsyah
+      </a>
+    </p>
+</footer>
+</body>
+</html>
